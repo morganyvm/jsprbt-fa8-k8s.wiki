@@ -1,1 +1,0 @@
-Bem vindo a wiki de jsprbt-fa8-k8s!
