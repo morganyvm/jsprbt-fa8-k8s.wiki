@@ -2,7 +2,7 @@
 
 ```bash
 mvn release:prepare -DdryRun=true
-mvn release:prepare
+mvn release:branch -DbranchName=release-<version>
 ```
 
 Como não tem deploymentRepository (e.g. Nexus) configurado:
