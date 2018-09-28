@@ -8,6 +8,8 @@ git merge <feature-branch>
 ```bash
 mvn release:prepare -DdryRun=true
 mvn release:branch -DbranchName=release-<version>
+git checkout release-<version>
+git tag v<version>
 ```
 
 ```bash
