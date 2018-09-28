@@ -2,7 +2,7 @@
 
 ```bash
 git checkout development
-git checkout -b <feature-branch>
+git checkout merge <feature-branch>
 ```
 
 ```bash
