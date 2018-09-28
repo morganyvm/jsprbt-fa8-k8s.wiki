@@ -1,4 +1,4 @@
-# Bem vindo a wiki de jsprbt-fa8-k8s!
+# Processo de Release
 
 ```bash
 mvn release:prepare -DdryRun=true
@@ -17,4 +17,4 @@ E as versões são atualizadas manualmente:
 git commit -m "[maven-release-plugin manually] version fixed by release:update-versions"
 ```
 
-[Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+Veja também: [Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
