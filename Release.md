@@ -2,7 +2,7 @@
 
 ```bash
 git checkout development
-git checkout merge <feature-branch>
+git merge <feature-branch>
 ```
 
 ```bash
@@ -12,7 +12,7 @@ mvn release:branch -DbranchName=release-<version>
 
 ```bash
 git checkout master
-git checkout merge release-<version>
+git merge release-<version>
 ```
 
 ```bash
