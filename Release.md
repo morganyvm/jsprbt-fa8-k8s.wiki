@@ -16,3 +16,5 @@ E as versões são atualizadas manualmente:
 ```bash
 git commit -m "[maven-release-plugin manually] version fixed by release:update-versions"
 ```
+
+[Gitflow Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
