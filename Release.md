@@ -15,7 +15,7 @@ git tag v<version>
 ```bash
 git checkout master
 git merge release-<version>
-git commit -m "[release-to-master] version 0.1.6 released"
+git commit -m "[release-to-master] version <version> released"
 git push
 ```
 
