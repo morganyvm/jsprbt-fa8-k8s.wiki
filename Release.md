@@ -12,7 +12,7 @@ mvn release:perform
 
 ```bash
 git checkout master
-git merge v<version>
+git merge development
 git commit -m "[release-to-master] version v<version> released"
 git push
 ```
