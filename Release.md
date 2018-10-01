@@ -6,27 +6,19 @@ git merge <feature-branch>
 ```
 
 ```bash
-mvn release:prepare -DdryRun=true
-mvn release:branch -DbranchName=release-<version>
-git checkout release-<version>
-git tag v<version>
+mvn release:prepare
+mvn release:perform
 ```
 
 ```bash
 git checkout master
-git merge release-<version>
-git commit -m "[release-to-master] version <version> released"
+git merge v<version>
+git commit -m "[release-to-master] version v<version> released"
 git push
 ```
 
 ```bash
 git checkout development
-```
-
-Como não tem deploymentRepository (e.g. Nexus) configurado:
-
-```bash
-mvn release:update-versions
 ```
 
 E as versões são atualizadas manualmente:
