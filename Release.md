@@ -17,16 +17,6 @@ git commit -m "[release-to-master] version v<version> released"
 git push
 ```
 
-```bash
-git checkout development
-```
-
-E as versões são atualizadas manualmente:
-
-```bash
-git commit -m "[maven-release-plugin manually] version fixed by release:update-versions"
-```
-
 # Novas features
 
 ```bash
